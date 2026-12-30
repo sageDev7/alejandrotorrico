@@ -588,3 +588,25 @@ h1,h2,h3,.h2{text-wrap:balance}
 @media (max-width:768px){
   .art-norma{text-align:center;padding:1.1rem 1rem 1.15rem}
 }
+
+/* 30/12: Sobre mí con retrato + siglas aclaradas */
+abbr[title]{text-decoration:none;cursor:help}
+.sobre{max-width:1180px;text-align:left}
+.sobre-grid{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:4.5rem;align-items:center}
+.sobre-foto{position:relative;margin:0}
+.sobre-foto::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid rgba(119,96,47,.45);border-top:2px solid var(--brass-d);pointer-events:none}
+.sobre-foto img{position:relative;display:block;width:100%;height:auto;aspect-ratio:880/1100;object-fit:cover;object-position:50% 30%;filter:saturate(.82) contrast(1.03);box-shadow:0 30px 60px -30px rgba(13,14,15,.55)}
+.sobre .lead{margin:1.3rem 0 0}
+.sobre .fojas{margin-top:2.6rem}
+.fojas li{padding:1.6rem 1.2rem}
+.fojas li:first-child{padding-left:0}
+.fojas em{display:block;font-style:normal;font-size:.8rem;line-height:1.35;color:var(--ink);margin-bottom:.55rem}
+.fojas span{font-size:.85rem}
+@media(max-width:1024px){.sobre-grid{gap:3rem}.fojas{grid-template-columns:1fr}.fojas li+li{border-left:0;border-top:1px solid var(--line-ink)}.fojas li,.fojas li:first-child{padding:1.2rem 0}}
+@media(max-width:768px){
+  .sobre{text-align:center}
+  .sobre-grid{grid-template-columns:minmax(0,1fr);gap:2.6rem}
+  .sobre-foto{width:calc(100% - 28px);max-width:300px;margin:14px auto 0;left:7px}
+  .sobre .lead{margin:1.3rem auto 0}
+  .fojas li,.fojas li:first-child{padding:1.3rem 0}
+}
