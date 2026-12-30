@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="supported-color-schemes" content="light only">
+<meta name="darkreader-lock">
+<meta name="robots" content="noindex">
+<title>Próximamente</title>
+<meta name="description" content="Sitio en preparación.">
+<meta name="theme-color" content="#050C09">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;1,400&family=Karla:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{--g:#050C09;--b:#03070C;--gold:#B89A55;--text:#DCD4C1}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{color-scheme:only light;background:var(--b)}
+  body{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:2rem 1.25rem;overflow:hidden;
+    font-family:"Karla",system-ui,sans-serif;color:var(--text);text-align:center;-webkit-font-smoothing:antialiased;
+    background:linear-gradient(125deg,var(--g) 0%,#07140F 45%,#050D14 85%,var(--b) 100%)}
+  /* viñeta muy cerrada: solo el centro respira */
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;
+    background:radial-gradient(ellipse 60% 55% at 50% 50%,transparent 0%,rgba(0,0,0,.55) 70%,rgba(0,0,0,.85) 100%)}
+  /* corte diagonal con filo dorado tenue, como el hero de la web */
+  .corte{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+  .corte polygon{fill:rgba(3,7,12,.5)}
+  .corte line{stroke:rgba(184,154,85,.28);stroke-width:1}
+  main{position:relative;z-index:1}
+  .orn{display:block;width:96px;height:46px;margin:0 auto 2.6rem;opacity:.75}
+  .orn path{fill:none;stroke:var(--gold);stroke-width:1.1;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.2,.7,.2,1) .4s forwards}
+  .orn rect{fill:var(--g);stroke:var(--gold);stroke-width:1.1;opacity:0;animation:fade 1.2s ease 1.6s forwards}
+  .orn .m{fill:var(--gold);animation-delay:.2s}
+  h1{font-family:"Cardo",Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(3.2rem,11vw,9rem);line-height:1;letter-spacing:-.01em;
+    color:var(--text);opacity:0;animation:rise 2s cubic-bezier(.2,.7,.2,1) .2s forwards}
+  .sep{display:block;width:64px;height:1px;margin:2.6rem auto 0;background:rgba(184,154,85,.5);transform:scaleX(0);animation:line 1.6s cubic-bezier(.2,.7,.2,1) 1.4s forwards}
+  footer{position:fixed;left:0;right:0;bottom:1.2rem;z-index:1;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(220,212,193,.22)}
+  footer a{color:rgba(220,212,193,.35);text-decoration:none;text-transform:none;letter-spacing:.06em}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes fade{to{opacity:1}}
+  @keyframes rise{from{opacity:0;transform:translateY(14px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+  @keyframes line{to{transform:none}}
+  @media (max-width:768px){.corte{display:none}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.orn path{stroke-dashoffset:0}.orn rect,h1{opacity:1}.sep{transform:none}}
+  @media (prefers-color-scheme:dark){:root{color-scheme:only light}html{background:var(--b)}}
+</style>
+</head>
+<body>
+<svg class="corte" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="88,0 100,0 100,100 83,100"/><line x1="88" y1="0" x2="83" y2="100" vector-effect="non-scaling-stroke"/></svg>
+<main>
+  <svg class="orn" viewBox="0 0 120 56" aria-hidden="true"><path pathLength="1" d="M60 10 V28 M16 28 H104 M16 28 V44 M60 28 V44 M104 28 V44"/><rect class="m" x="54" y="4" width="12" height="12" transform="rotate(45 60 10)"/><rect x="11" y="43" width="10" height="10" transform="rotate(45 16 48)"/><rect x="55" y="43" width="10" height="10" transform="rotate(45 60 48)"/><rect x="99" y="43" width="10" height="10" transform="rotate(45 104 48)"/></svg>
+  <h1>Próximamente</h1>
+  <span class="sep" aria-hidden="true"></span>
+</main>
+<footer>Desarrollado por <a href="https://www.instagram.com/sageedev/" target="_blank" rel="noopener">@sageeDev</a></footer>
+</body>
+</html>

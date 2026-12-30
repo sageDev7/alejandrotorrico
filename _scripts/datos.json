@@ -1,0 +1,13 @@
+{
+  "sitio": "Dr. Alejandro Torrico",
+  "titulo_corto": "Dr. Alejandro Torrico",
+  "responsable": "el Dr. Alejandro Torrico, abogado (Mat. C.A.L.P. T° 71 F° 239)",
+  "domicilio": "La Plata, provincia de Buenos Aires",
+  "email": "abogado.lp@yahoo.com",
+  "telefono": "+54 9 221 314-3142",
+  "persona": "yo",
+  "formulario": false,
+  "btn": "btn-brass",
+  "theme_color": "#151718",
+  "css": {"fondo": "var(--c1)", "fondo_hero": "var(--c0)", "texto_hero": "var(--text)", "acento": "var(--brass)", "muted": "var(--muted)", "titulos": "var(--head)"}
+}

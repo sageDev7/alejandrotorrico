@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /_v1/
+Disallow: /_v2-dic/
+Disallow: /_v3-descartada/
+Disallow: /_subir/
+Disallow: /_descartadas/
+Disallow: /_scripts/
+Disallow: /proximamente/
+Disallow: /brief.pdf
+
+Sitemap: https://abogadolp.com.ar/sitemap.xml
